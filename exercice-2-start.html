@@ -10,22 +10,36 @@
       }
   
       .main {
+        display: flex;
+        flex-direction: row;
+        gap: 3em;
+        padding-left: 3em;
+        padding-right: 3em;
         height: 100vh;
         background: #25384B;
       }
 
       .left-section {
         background: #A3CFCC;
+        flex-grow: 1;
       
       }
 
       .right-section {
+        display: flex;
+        flex-direction: column;
         background: #F7CFB6;
+        width: 10em;
+        padding: 1em;
+        gap: 1em;
+        box-sizing: border-box;
        
       }
 
       .item {
         background: #86C2DE;
+        height: 100px;
+
       }
  
     </style>
